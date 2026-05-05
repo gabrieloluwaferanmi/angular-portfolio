@@ -1,0 +1,30 @@
+.card {
+  border: 1px solid var(--border);
+  border-radius: 28px;
+  padding: 40px;
+  background: rgba(15, 23, 42, 0.66);
+  box-shadow: var(--shadow);
+}
+
+h2 {
+  margin-top: 0;
+  font-size: 2rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+}
+
+.project {
+  padding: 22px;
+  border-radius: 20px;
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.project p {
+  color: var(--muted);
+  line-height: 1.7;
+}
